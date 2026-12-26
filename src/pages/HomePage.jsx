@@ -25,7 +25,7 @@ export default function HomePage() {
   return (
     <section className="page">
       <div className="hero">
-        <span className="hero-badge">بخش ۶ — استقرار سایت ایستا</span>
+        <span className="hero-badge">بخش ۶ — استقرار سایت ایستا (نسخه ۱.۱ — انتشار خودکار)</span>
         <h1>پروژه CI/CD آزمایشگاه مهندسی نرم‌افزار ۶</h1>
         <p>
           این وب‌سایت ایستا برای نمایش معماری پایپ‌لاین یکپارچه‌سازی و استقرار پیوسته طراحی شده
